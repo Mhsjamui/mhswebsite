@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mount Hebron School, Jamui</title>
+<meta name="description" content="Mount Hebron School, Jamui, Bihar. School information, contact details and the MHS Parent app.">
+<style>
+  :root { --main:#6a00b8; --soft:#f3ecfb; --text:#222; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: Arial, "Noto Sans Devanagari", sans-serif; color:var(--text); line-height:1.6; background:#fff; }
+  header { background:var(--main); color:#fff; padding:28px 18px 24px; text-align:center; }
+  header h1 { margin:0 0 4px; font-size:1.8rem; }
+  header p { margin:0; opacity:.9; }
+  .lang { margin-top:14px; }
+  .lang button { background:transparent; color:#fff; border:1px solid #fff; border-radius:18px; padding:6px 16px; font-size:.95rem; cursor:pointer; margin:0 4px; }
+  .lang button.on { background:#fff; color:var(--main); font-weight:bold; }
+  main { max-width:860px; margin:0 auto; padding:8px 18px 30px; }
+  section { margin-top:26px; }
+  h2 { color:var(--main); font-size:1.3rem; border-bottom:2px solid var(--soft); padding-bottom:4px; }
+  .card { background:var(--soft); border-radius:10px; padding:14px 16px; }
+  ul { padding-left:20px; }
+  .btn { display:inline-block; background:var(--main); color:#fff; text-decoration:none; padding:10px 18px; border-radius:8px; margin-top:6px; }
+  .soon { display:inline-block; background:#fff; border:1px dashed var(--main); color:var(--main); padding:8px 14px; border-radius:8px; margin-top:6px; }
+  footer { background:#f6f6f6; text-align:center; font-size:.9rem; padding:16px 18px; }
+  footer a { color:var(--main); }
+  body[data-lang="en"] .hi { display:none; }
+  body[data-lang="hi"] .en { display:none; }
+</style>
+</head>
+<body data-lang="en">
+
+<header>
+  <h1>Mount Hebron School</h1>
+  <p class="en">Jamui, Bihar, India</p>
+  <p class="hi">जमुई, बिहार, भारत</p>
+  <div class="lang">
+    <button id="b-en" class="on" type="button">English</button>
+    <button id="b-hi" type="button">हिंदी</button>
+  </div>
+</header>
+
+<main>
+
+<section>
+  <h2><span class="en">About the school</span><span class="hi">विद्यालय के बारे में</span></h2>
+  <p class="en">[ABOUT THE SCHOOL: write 3 or 4 lines: classes offered, year the school started, board, and what the school stands for.]</p>
+  <p class="hi">[विद्यालय के बारे में: 3 या 4 पंक्तियाँ लिखें: कौन-सी कक्षाएँ हैं, विद्यालय कब शुरू हुआ, बोर्ड, और विद्यालय का उद्देश्य।]</p>
+</section>
+
+<section>
+  <h2><span class="en">MHS Parent app</span><span class="hi">MHS Parent ऐप</span></h2>
+  <div class="card">
+    <div class="en">
+      <p>MHS Parent is the school's app for parents and students. After logging in with the family number and password given by the school office, you can see:</p>
+      <ul>
+        <li>attendance and marks</li>
+        <li>class timetable, examination timetable and the school calendar</li>
+        <li>fee dues and receipts</li>
+        <li>school notices and rules</li>
+      </ul>
+      <p>The app opens with your fingerprint or phone lock, and shows only the children of your own family.</p>
+      <span class="soon">Coming soon on Google Play</span>
+    </div>
+    <div class="hi">
+      <p>MHS Parent विद्यालय का अभिभावकों और विद्यार्थियों के लिए ऐप है। विद्यालय कार्यालय से मिली परिवार संख्या और पासवर्ड से लॉगिन करके आप देख सकते हैं:</p>
+      <ul>
+        <li>उपस्थिति और अंक</li>
+        <li>कक्षा की समय-सारणी, परीक्षा समय-सारणी और विद्यालय का कैलेंडर</li>
+        <li>फीस बकाया और रसीदें</li>
+        <li>विद्यालय की सूचनाएँ और नियम</li>
+      </ul>
+      <p>ऐप फ़िंगरप्रिंट या फ़ोन लॉक से खुलता है और केवल आपके अपने परिवार के बच्चे दिखाता है।</p>
+      <span class="soon">जल्द ही Google Play पर</span>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2><span class="en">Contact us</span><span class="hi">संपर्क</span></h2>
+  <div class="card">
+    <p class="en"><b>Mount Hebron School</b><br>
+      [SCHOOL ADDRESS], Jamui, Bihar, India<br>
+      Phone: [SCHOOL PHONE]<br>
+      Email: [SCHOOL EMAIL]</p>
+    <p class="hi"><b>माउंट हेब्रोन स्कूल</b><br>
+      [विद्यालय का पता], जमुई, बिहार, भारत<br>
+      फ़ोन: [SCHOOL PHONE]<br>
+      ईमेल: [SCHOOL EMAIL]</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <a href="/privacy-policy.html"><span class="en">Privacy Policy</span><span class="hi">निजता नीति</span></a>
+  <br>&copy; Mount Hebron School, Jamui
+</footer>
+
+<script>
+(function () {
+  var en = document.getElementById("b-en"), hi = document.getElementById("b-hi");
+  function set(l) {
+    document.body.setAttribute("data-lang", l);
+    document.documentElement.lang = l;
+    en.className = l === "en" ? "on" : "";
+    hi.className = l === "hi" ? "on" : "";
+  }
+  en.onclick = function () { set("en"); };
+  hi.onclick = function () { set("hi"); };
+})();
+</script>
+</body>
+</html>

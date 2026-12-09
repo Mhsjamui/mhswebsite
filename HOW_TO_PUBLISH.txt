@@ -1,0 +1,49 @@
+MOUNT HEBRON SCHOOL WEBSITE: how to put it online (free, GitHub Pages)
+=====================================================================
+Files: index.html, privacy-policy.html, CNAME, .nojekyll
+Do NOT put any password, key or database in this folder.
+
+PART 1. FILL IN THE DETAILS
+1. Open index.html and privacy-policy.html in VS Code.
+2. Search for "[" and replace every square-bracket placeholder:
+   [ABOUT THE SCHOOL ...], [विद्यालय के बारे में ...], [SCHOOL ADDRESS], [विद्यालय का पता], [SCHOOL PHONE], [SCHOOL EMAIL].
+3. Write only facts that are true and that the school agrees to show in public.
+
+PART 2. A NEW GITHUB REPOSITORY (separate from MHS_Soft)
+1. On github.com create a new PUBLIC repository named: mhschool-website
+2. In PowerShell:
+   cd C:\
+   mkdir mhschool-website
+3. Copy the 4 files into C:\mhschool-website  (index.html, privacy-policy.html, CNAME, .nojekyll).
+   The .nojekyll file starts with a dot and may be hidden in File Explorer; make sure it is copied.
+4. In PowerShell:
+   cd C:\mhschool-website
+   git init
+   git add .
+   git commit -m "School website"
+   git branch -M main
+   git remote add origin https://github.com/Mhsjamui/mhschool-website.git
+   git push -u origin main
+5. On GitHub: the repository > Settings > Pages > Source: "Deploy from a branch" > Branch: main, folder / (root) > Save.
+6. Same page, "Custom domain": type  mhschool.co.in  > Save. (The CNAME file already says this.)
+
+PART 3. DNS (at the registrar of mhschool.co.in)
+In the registrar's DNS panel add these records. Remove any old A or CNAME record for "@" or "www" that points somewhere else,
+but first write down what is there, in case something else uses it.
+  Type A      Name @    Value 185.199.108.153
+  Type A      Name @    Value 185.199.109.153
+  Type A      Name @    Value 185.199.110.153
+  Type A      Name @    Value 185.199.111.153
+  Type CNAME  Name www  Value Mhsjamui.github.io
+These addresses are GitHub's current ones; GitHub's own page "Managing a custom domain for your GitHub Pages site" lists them.
+Do not change MX (email) records if the domain already has email.
+
+PART 4. CHECK
+1. Wait from a few minutes to a few hours for DNS.
+2. Back in GitHub > Settings > Pages, when the green check appears tick "Enforce HTTPS".
+3. Open https://mhschool.co.in and https://mhschool.co.in/privacy-policy.html in a private window.
+4. The privacy address for Google Play is then:  https://mhschool.co.in/privacy-policy.html
+   (Change it in the Play Console only when it opens correctly.)
+
+PART 5. mhsjamui.com (the second domain)
+Optional: at its registrar set a "forward / redirect" of mhsjamui.com to https://mhschool.co.in .
