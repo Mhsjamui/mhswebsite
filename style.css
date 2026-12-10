@@ -51,7 +51,7 @@ a { color: var(--p); }
 .hero .wrap { position: relative; z-index: 2; min-height: 540px; display: flex; align-items: flex-end; }
 .hero .box { max-width: 640px; padding: 30px 0 62px; }
 .hero .kick { display: inline-block; background: var(--y); color: #2a0045; font-weight: bold; font-size: .82rem; letter-spacing: .08em; padding: 3px 10px; border-radius: 4px; }
-.hero blockquote { margin: 14px 0 10px; font-size: 2.05rem; line-height: 1.22; font-style: italic; text-shadow: 0 2px 10px rgba(0, 0, 0, .35); }
+.hero blockquote, .hero .headline { margin: 14px 0 20px; font-size: 2.05rem; line-height: 1.22; font-style: italic; text-shadow: 0 2px 10px rgba(0, 0, 0, .35); }
 .hero cite { display: block; font-style: normal; font-size: 1.05rem; margin-bottom: 20px; }
 .hero cite b { color: var(--y); }
 .btn { display: inline-block; text-decoration: none; padding: 11px 22px; border-radius: 8px; font-weight: bold; font-family: var(--serif); font-size: 1rem; border: 2px solid transparent; }
@@ -147,7 +147,7 @@ footer.foot .copy { border-top: 1px solid rgba(255, 255, 255, .2); text-align: c
   .hero, .hero .wrap { min-height: 420px; }
   .hero::after { background: linear-gradient(180deg, rgba(40, 0, 70, .35) 0%, rgba(40, 0, 70, .85) 100%); }
   .hero .wrap { align-items: flex-end; }
-  .hero blockquote { font-size: 1.45rem; }
+  .hero blockquote, .hero .headline { font-size: 1.6rem; }
   .btn.o { margin-left: 0; margin-top: 8px; }
   .cards { grid-template-columns: 1fr; }
   .quick { margin-top: -26px; }
